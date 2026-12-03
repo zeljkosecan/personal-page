@@ -8,24 +8,56 @@ description: Project overview and live deployment link for a project hosted on O
 
 # Project deployed on OpenShift
 
-Replace this title and summary with the name of your project and what it does.
+Trading Manager Store applications provide application information, configuration guidance,
+download links, ratings, comments, and reviews in a distributed, cloud-native environment.
 
 <p class="hero-actions">
-  <a class="button button-primary" href="https://YOUR-OPENSHIFT-APP.example.com" target="_blank" rel="noopener noreferrer">
-    Open live project <span aria-hidden="true">↗</span>
-  </a>
   <a class="button button-secondary" href="{{ '/' | relative_url }}">Back to profile</a>
 </p>
 
 ## Overview
 
-Describe the problem this project solves, who it is for, and the most important things
-you built.
+A collection of Trading Manager Store applications deployed on OpenShift. The apps provide
+information about how to configure the Trading Manager application, download links,
+application information, ratings, comments, and reviews.
 
 ## My contribution
 
-Add a few points about your role, technical decisions, and results.
+Designed and implemented the frontend applications, backend APIs, cloud deployments,
+database integration, and event communication between the services. Deployments are
+automated with Tekton pipelines and Helm charts.
 
 ## Technologies
 
-Replace these examples with the tools and technologies used in this project.
+OpenShift, Kubernetes, Java, Kotlin, Go, .NET, Python, Node.js, React, Angular, Vue.js,
+Flutter, GraphQL, REST, Kafka, PostgreSQL, Tekton, and Helm.
+
+## Static servers
+
+- [React + Vite + TypeScript Trading Manager Store](https://react-vite-ts-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [Angular Trading Manager Store](https://angular-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [Vue.js Trading Manager Store](https://vue-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [Flutter Trading Manager Store](https://flutter-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+
+## Backend servers
+
+- [Kotlin Trading Manager Store](https://kotlin-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [Java Trader Store API](https://java-trader-store-api-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [Go Trading Manager Store](https://go-trading-manager-store-app-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [.NET Trading Manager Store API](https://net-trading-manager-store-api-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [Python Trading Manager Store](https://python-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [Node.js Trading Manager Store](https://node-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+
+## GraphQL servers
+
+- [Java GraphQL Trading Manager Store](https://java-graphql-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [Go GraphQL Trading Manager Store](https://go-gql-trading-manager-store-app-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+
+## Kafka
+
+All backend servers are connected through Kafka. When one server updates the database,
+the event is distributed to the other servers so that connected services receive updates.
+
+## Database
+
+PostgreSQL is used as the application database on OpenShift.
