@@ -18,7 +18,9 @@ description: Profile and selected software projects by Željko.
 
 <p class="hero-actions">
   <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
-  <a class="button button-secondary" href="{{ '/assets/cv.pdf' | relative_url }}">Download my CV <span aria-hidden="true">↗</span></a>
+  <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQCSI13ng4B7SaGX88r0ZKP1Aas66QTwX70OVEUEU2QaB3I?e=fBGfBc" target="_blank" rel="noopener noreferrer">English CV <span aria-hidden="true">↗</span></a>
+  <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQC5ZbrfJEKxQaitcjjIkj7yAe1fGbyfseQ2WJVZ5R8E12A?e=dxCfVF" target="_blank" rel="noopener noreferrer">German CV <span aria-hidden="true">↗</span></a>
+  <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQAfnR9gyOO0QKFfzibkoDRWAdINSjROhOtb2g47IvLWMZ4?e=zr8BUT" target="_blank" rel="noopener noreferrer">English ATS CV <span aria-hidden="true">↗</span></a>
 </p>
 
 ## Professional summary
@@ -150,4 +152,4 @@ Explore these projects for more detail about what I built and where they’re de
 <h2 id="contact">Contact</h2>
 
 I’m open to hearing about software engineering opportunities and interesting projects.
-[Get in touch](mailto:YOUR-EMAIL@example.com) or [view my GitHub profile](https://github.com/zeljkosecan).
+[Get in touch](mailto:zeljko_secan@yahoo.com) or [view my GitHub profile](https://github.com/zeljkosecan).
