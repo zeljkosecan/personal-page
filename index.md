@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Profile
-description: Profile and selected software projects by Željko.
+description: Profile and selected software projects by Željko Secan.
 ---
 
 <p class="eyebrow"><span class="status-dot"></span> SOFTWARE ENGINEER · PORTFOLIO</p>

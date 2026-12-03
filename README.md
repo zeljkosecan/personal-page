@@ -6,7 +6,7 @@ A Markdown-based portfolio published with GitHub Pages and Jekyll. The profile i
 
 ## Personalize the site
 
-- Replace `Your Name` and the sample profile text in `index.md`.
+- Replace the sample profile text in `index.md`.
 - Update the project names, summaries, and live deployment URLs in `render.md` and
   `openshift.md`.
 - Update the English, German, and English ATS CV links in `_layouts/default.html` and `index.md` if their public URLs change.
