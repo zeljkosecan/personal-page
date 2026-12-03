@@ -8,7 +8,8 @@ description: Project overview and live deployment link for a project hosted on R
 
 # Project deployed on Render
 
-Replace this title and summary with the name of your project and what it does.
+Trading Manager Store applications provide application information, configuration guidance,
+download links, ratings, comments, and reviews in a distributed, cloud-native environment.
 
 <p class="hero-actions">
   <a class="button button-secondary" href="{{ '/' | relative_url }}">Back to profile</a>
@@ -62,3 +63,12 @@ and OpenAPI.
 
 - [Java GraphQL Trading Manager Store](https://java-graphql-trading-manager-store.onrender.com)
 - [Go GraphQL Trading Manager Store](https://go-gql-trading-manager-store-app.onrender.com)
+
+## Kafka
+
+The Java and Kotlin backend servers use Kafka to distribute database update events so
+connected services can receive updates.
+
+## Database
+
+All backend servers use PostgreSQL as the application database on Render.
