@@ -23,9 +23,9 @@ description: Profile and selected software projects by Željko Secan.
   <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQAfnR9gyOO0QKFfzibkoDRWAdINSjROhOtb2g47IvLWMZ4?e=zr8BUT" target="_blank" rel="noopener noreferrer">English ATS CV <span aria-hidden="true">↗</span></a>
 </p>
 
-## Professional summary
+<h2 id="summary">Professional summary</h2>
 
-**Senior IT Consultant | Full-Stack Engineer | Solution Architect | DevOps Engineer**
+Senior IT Consultant, Full-Stack Engineer, Solution Architect, DevOps Engineer
 
 Results-driven technology professional with more than 20 years of experience designing,
 developing, and delivering enterprise-scale solutions within the banking,
@@ -41,35 +41,9 @@ scalability, operational excellence, and business value for large organizations.
 
 ## Core competencies
 
-- Java
-- Kotlin
-- Angular
-- Python
-- Go
-- React
-- Vue.js
-- Flutter
-- SQL
-- Azure
-- Kubernetes
-- OpenShift
-- Terraform
-- CI/CD
-- Keycloak
-- Kafka
-- RabbitMQ
-- GraphQL
-- PostgreSQL
-- Oracle
-- MongoDB
-- Prometheus
-- Grafana
-- ELK
-- Splunk
-- Scrum
-- Kanban
-- SAFe
-- DevSecOps
+Java, Kotlin, Angular, Python, Go, React, Vue.js, Flutter, SQL, Azure, Kubernetes,
+OpenShift, Terraform, CI/CD, Keycloak, Kafka, RabbitMQ, GraphQL, PostgreSQL, Oracle,
+MongoDB, Prometheus, Grafana, ELK, Splunk, Scrum, Kanban, SAFe, DevSecOps
 
 ## Technical skills
 
@@ -125,12 +99,6 @@ JetBrains, Excel, Copilot, Gemini
 
 Agile Development, Scrum, Kanban, Cloud-Native Architectures, Domain-Driven Design (DDD),
 Test-Driven Development (TDD)
-
-<h2 id="about">About me</h2>
-
-I’m a software engineer interested in building useful, reliable applications and taking
-them all the way to production. Add a few details about your background, strengths, and
-what you’d bring to your next role.
 
 <h2 id="projects">Selected projects</h2>
 
