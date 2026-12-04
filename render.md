@@ -66,8 +66,8 @@ and OpenAPI.
 
 ## Kafka
 
-The Java and Kotlin backend servers use Kafka to distribute database update events so
-connected services can receive updates.
+All backend servers are connected through Kafka. When one server updates the database,
+the event is distributed to the other servers so that connected services receive updates.
 
 ## Database
 
