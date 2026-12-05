@@ -30,7 +30,7 @@ automated with Tekton pipelines and Helm charts.
 ## Technologies
 
 OpenShift, Kubernetes, Java, Kotlin, Go, .NET, Python, Node.js, React, Angular, Vue.js,
-Flutter, GraphQL, REST, Kafka, PostgreSQL, Tekton, and Helm.
+GraphQL, REST, Kafka, PostgreSQL, Tekton, and Helm.
 
 ## Static servers
 
