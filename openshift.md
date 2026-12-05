@@ -37,7 +37,6 @@ Flutter, GraphQL, REST, Kafka, PostgreSQL, Tekton, and Helm.
 - [React + Vite + TypeScript Trading Manager Store](https://react-vite-ts-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 - [Angular Trading Manager Store](https://angular-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 - [Vue.js Trading Manager Store](https://vue-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
-- [Flutter Trading Manager Store](https://flutter-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 
 ## Backend servers
 
