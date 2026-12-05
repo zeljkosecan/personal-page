@@ -168,10 +168,11 @@ a:focus-visible {
 
 .hero h1 {
   margin: 0;
-  font-size: clamp(4rem, 8vw, 7rem);
+  font-size: clamp(2.25rem, 6vw, 4.25rem);
   font-weight: 600;
   line-height: 0.98;
   letter-spacing: -0.085em;
+  white-space: nowrap;
 }
 
 .name-highlight,
@@ -743,7 +744,11 @@ a:focus-visible {
   }
 
   .hero h1 {
-    font-size: clamp(3.8rem, 16vw, 5.5rem);
+    font-size: clamp(2rem, 9vw, 3.25rem);
+  }
+
+  .markdown-page > h1 {
+    font-size: clamp(1.75rem, 8vw, 2.25rem);
   }
 
   .hero-intro {
@@ -812,10 +817,11 @@ a:focus-visible {
 .markdown-page > h1 {
   max-width: 850px;
   margin: 0 0 1.5rem;
-  font-size: clamp(3rem, 8vw, 6rem);
+  font-size: clamp(2.25rem, 6vw, 4.25rem);
   font-weight: 600;
   line-height: 1.02;
   letter-spacing: -0.08em;
+  white-space: nowrap;
 }
 
 .markdown-page > h2 {

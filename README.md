@@ -9,7 +9,7 @@ A Markdown-based portfolio published with GitHub Pages and Jekyll. The profile i
 - Replace the sample profile text in `index.md`.
 - Update the project names, summaries, and live deployment URLs in `render.md` and
   `openshift.md`.
-- Update the English, German, and English ATS CV links in `_layouts/default.html` and `index.md` if their public URLs change.
+- Update the English, German, English ATS, and German ATS CV links in `_layouts/default.html` and `index.md` if their public URLs change.
 - Update the email address in `index.md`.
 - Change `baseurl` in `_config.yml` if the repository name or Pages URL changes.
 

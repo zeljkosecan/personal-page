@@ -21,6 +21,7 @@ description: Profile and selected software projects by Željko Secan.
   <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQCSI13ng4B7SaGX88r0ZKP1Aas66QTwX70OVEUEU2QaB3I?e=fBGfBc" target="_blank" rel="noopener noreferrer">English CV <span aria-hidden="true">↗</span></a>
   <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQC5ZbrfJEKxQaitcjjIkj7yAe1fGbyfseQ2WJVZ5R8E12A?e=dxCfVF" target="_blank" rel="noopener noreferrer">German CV <span aria-hidden="true">↗</span></a>
   <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQAfnR9gyOO0QKFfzibkoDRWAdINSjROhOtb2g47IvLWMZ4?e=zr8BUT" target="_blank" rel="noopener noreferrer">English ATS CV <span aria-hidden="true">↗</span></a>
+  <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQCD8TtSNRKOTaY44PQ7H5v2AYZK-SPhta2w-xUjWuA0z5o?e=6Biiso" target="_blank" rel="noopener noreferrer">German ATS CV <span aria-hidden="true">↗</span></a>
 </p>
 
 <h2 id="summary">Professional summary</h2>
