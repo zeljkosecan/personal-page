@@ -91,7 +91,25 @@ a:focus-visible {
   gap: 0.5rem;
 }
 
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.language-switch [aria-current="true"] {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.language-switch a:hover {
+  color: var(--accent);
+}
+
 .site-header nav a,
+.language-switch a,
 .site-footer > a:last-child {
   transition: color 160ms ease;
 }
@@ -732,6 +750,10 @@ a:focus-visible {
     gap: 0.3rem;
     flex-wrap: wrap;
     justify-content: flex-end;
+  }
+
+  .language-switch {
+    margin-left: auto;
   }
 
   .header-link {

@@ -2,6 +2,8 @@
 layout: default
 title: Profile
 description: Profile and selected software projects by Željko Secan.
+lang: en
+translation: /de/
 ---
 
 <p class="eyebrow"><span class="status-dot"></span> SOFTWARE ENGINEER · PORTFOLIO</p>
@@ -18,10 +20,8 @@ description: Profile and selected software projects by Željko Secan.
 
 <p class="hero-actions">
   <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
-  <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQCSI13ng4B7SaGX88r0ZKP1Aas66QTwX70OVEUEU2QaB3I?e=fBGfBc" target="_blank" rel="noopener noreferrer">English CV <span aria-hidden="true">↗</span></a>
-  <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQC5ZbrfJEKxQaitcjjIkj7yAe1fGbyfseQ2WJVZ5R8E12A?e=dxCfVF" target="_blank" rel="noopener noreferrer">German CV <span aria-hidden="true">↗</span></a>
-  <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQAfnR9gyOO0QKFfzibkoDRWAdINSjROhOtb2g47IvLWMZ4?e=zr8BUT" target="_blank" rel="noopener noreferrer">English ATS CV <span aria-hidden="true">↗</span></a>
-  <a class="button button-secondary" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQCD8TtSNRKOTaY44PQ7H5v2AYZK-SPhta2w-xUjWuA0z5o?e=6Biiso" target="_blank" rel="noopener noreferrer">German ATS CV <span aria-hidden="true">↗</span></a>
+  <a class="button button-secondary" href="{{ site.cv_links.en.standard }}" target="_blank" rel="noopener noreferrer">English CV <span aria-hidden="true">↗</span></a>
+  <a class="button button-secondary" href="{{ site.cv_links.en.ats }}" target="_blank" rel="noopener noreferrer">English ATS CV <span aria-hidden="true">↗</span></a>
 </p>
 
 <h2 id="summary">Professional summary</h2>

@@ -1,15 +1,16 @@
 # Personal portfolio
 
-A Markdown-based portfolio published with GitHub Pages and Jekyll. The profile is in
+A Markdown-based English/German portfolio published with GitHub Pages and Jekyll. English
+pages are at the site root; their German translations are in `de/`. The profile is in
 `index.md`; the Render and OpenShift project pages are maintained separately in
 `render.md` and `openshift.md`.
 
 ## Personalize the site
 
-- Replace the sample profile text in `index.md`.
+- Replace the profile text in `index.md` and its German translation in `de/index.md`.
 - Update the project names, summaries, and live deployment URLs in `render.md` and
-  `openshift.md`.
-- Update the English, German, English ATS, and German ATS CV links in `_layouts/default.html` and `index.md` if their public URLs change.
+  `openshift.md` and the corresponding translations in `de/`.
+- Update the English and German CV URLs in `_config.yml` if their public links change.
 - Update the email address in `index.md`.
 - Change `baseurl` in `_config.yml` if the repository name or Pages URL changes.
 

@@ -1,5 +1,11 @@
 <!doctype html>
-<html lang="en">
+{% assign page_language = page.lang | default: 'en' %}
+{% assign language_home = '/' %}
+{% assign cv_links = site.cv_links[page_language] %}
+{% if page_language == 'de' %}
+  {% assign language_home = '/de/' %}
+{% endif %}
+<html lang="{{ page_language }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,20 +21,52 @@
     <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    {% if page_language == 'de' %}
+      {% assign skip_label = 'Zum Inhalt springen' %}
+      {% assign nav_label = 'Hauptnavigation' %}
+      {% assign summary_label = 'Über mich' %}
+      {% assign projects_label = 'Projekte' %}
+      {% assign contact_label = 'Kontakt' %}
+      {% assign standard_cv_label = 'Lebenslauf' %}
+      {% assign ats_cv_label = 'ATS-Lebenslauf' %}
+      {% assign language_label = 'Sprache' %}
+      {% assign current_language_label = 'Deutsch' %}
+      {% assign other_language_label = 'English' %}
+      {% assign footer_description = 'Mit Sorgfalt gestaltet und entwickelt.' %}
+      {% assign back_to_top_label = 'Nach oben ↑' %}
+      {% assign home_aria_label = 'Željko Secan, Startseite' %}
+    {% else %}
+      {% assign skip_label = 'Skip to content' %}
+      {% assign nav_label = 'Main navigation' %}
+      {% assign summary_label = 'Summary' %}
+      {% assign projects_label = 'Projects' %}
+      {% assign contact_label = 'Contact' %}
+      {% assign standard_cv_label = 'English CV' %}
+      {% assign ats_cv_label = 'English ATS CV' %}
+      {% assign language_label = 'Language' %}
+      {% assign current_language_label = 'English' %}
+      {% assign other_language_label = 'Deutsch' %}
+      {% assign footer_description = 'Designed and built with care.' %}
+      {% assign back_to_top_label = 'Back to top ↑' %}
+      {% assign home_aria_label = 'Željko Secan, home' %}
+    {% endif %}
+
+    <a class="skip-link" href="#main">{{ skip_label }}</a>
 
     <header class="site-header">
-      <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Željko Secan, home">ZS<span>.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}#summary">Summary</a>
-        <a href="{{ '/' | relative_url }}#projects">Projects</a>
-        <a href="{{ '/' | relative_url }}#contact">Contact</a>
+      <a class="wordmark" href="{{ language_home | relative_url }}" aria-label="{{ home_aria_label }}">ZS<span>.</span></a>
+      <nav aria-label="{{ nav_label }}">
+        <a href="{{ language_home | relative_url }}#summary">{{ summary_label }}</a>
+        <a href="{{ language_home | relative_url }}#projects">{{ projects_label }}</a>
+        <a href="{{ language_home | relative_url }}#contact">{{ contact_label }}</a>
+      </nav>
+      <nav class="language-switch" aria-label="{{ language_label }}">
+        <span lang="{{ page_language }}" aria-current="true">{{ current_language_label }}</span>
+        <a href="{{ page.translation | relative_url }}" lang="{% if page_language == 'de' %}en{% else %}de{% endif %}" hreflang="{% if page_language == 'de' %}en{% else %}de{% endif %}">{{ other_language_label }}</a>
       </nav>
       <div class="cv-links">
-        <a class="header-link" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQCSI13ng4B7SaGX88r0ZKP1Aas66QTwX70OVEUEU2QaB3I?e=fBGfBc" target="_blank" rel="noopener noreferrer">English CV <span aria-hidden="true">↗</span></a>
-        <a class="header-link" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQC5ZbrfJEKxQaitcjjIkj7yAe1fGbyfseQ2WJVZ5R8E12A?e=dxCfVF" target="_blank" rel="noopener noreferrer">German CV <span aria-hidden="true">↗</span></a>
-        <a class="header-link" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQAfnR9gyOO0QKFfzibkoDRWAdINSjROhOtb2g47IvLWMZ4?e=zr8BUT" target="_blank" rel="noopener noreferrer">English ATS CV <span aria-hidden="true">↗</span></a>
-        <a class="header-link" href="https://1drv.ms/w/c/4c9b54b2dad437be/IQCD8TtSNRKOTaY44PQ7H5v2AYZK-SPhta2w-xUjWuA0z5o?e=6Biiso" target="_blank" rel="noopener noreferrer">German ATS CV <span aria-hidden="true">↗</span></a>
+        <a class="header-link" href="{{ cv_links.standard }}" target="_blank" rel="noopener noreferrer">{{ standard_cv_label }} <span aria-hidden="true">↗</span></a>
+        <a class="header-link" href="{{ cv_links.ats }}" target="_blank" rel="noopener noreferrer">{{ ats_cv_label }} <span aria-hidden="true">↗</span></a>
       </div>
     </header>
 
@@ -37,9 +75,9 @@
     </main>
 
     <footer class="site-footer section-wrap">
-      <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Back to profile">ZS<span>.</span></a>
-      <p>Designed and built with care.</p>
-      <a href="#main">Back to top ↑</a>
+      <a class="wordmark" href="{{ language_home | relative_url }}" aria-label="{{ home_aria_label }}">ZS<span>.</span></a>
+      <p>{{ footer_description }}</p>
+      <a href="#main">{{ back_to_top_label }}</a>
     </footer>
   </body>
 </html>

@@ -3,3 +3,10 @@ description: Portfolio of Željko Secan, a software engineer building and deploy
 url: https://zeljkosecan.github.io
 baseurl: /personal-page
 markdown: kramdown
+cv_links:
+  en:
+    standard: "https://1drv.ms/w/c/4c9b54b2dad437be/IQCSI13ng4B7SaGX88r0ZKP1Aas66QTwX70OVEUEU2QaB3I?e=fBGfBc"
+    ats: "https://1drv.ms/w/c/4c9b54b2dad437be/IQAfnR9gyOO0QKFfzibkoDRWAdINSjROhOtb2g47IvLWMZ4?e=zr8BUT"
+  de:
+    standard: "https://1drv.ms/w/c/4c9b54b2dad437be/IQC5ZbrfJEKxQaitcjjIkj7yAe1fGbyfseQ2WJVZ5R8E12A?e=dxCfVF"
+    ats: "https://1drv.ms/w/c/4c9b54b2dad437be/IQCD8TtSNRKOTaY44PQ7H5v2AYZK-SPhta2w-xUjWuA0z5o?e=6Biiso"

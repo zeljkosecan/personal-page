@@ -2,6 +2,8 @@
 layout: default
 title: Render project
 description: Project overview and live deployment link for a project hosted on Render.
+lang: en
+translation: /de/render.html
 ---
 
 <p class="eyebrow"><span class="status-dot"></span> PROJECT · RENDER</p>

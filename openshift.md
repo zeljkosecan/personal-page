@@ -2,6 +2,8 @@
 layout: default
 title: OpenShift project
 description: Project overview and live deployment link for a project hosted on OpenShift.
+lang: en
+translation: /de/openshift.html
 ---
 
 <p class="eyebrow"><span class="status-dot"></span> PROJECT · OPENSHIFT</p>
@@ -32,13 +34,15 @@ automated with Tekton pipelines and Helm charts.
 OpenShift, Kubernetes, Java, Kotlin, Go, .NET, Python, Node.js, React, Angular, Vue.js,
 GraphQL, REST, Kafka, PostgreSQL, Tekton, and Helm.
 
-## Static servers
+## Trading Manager Store
+
+### Static servers
 
 - [React + Vite + TypeScript Trading Manager Store](https://react-vite-ts-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 - [Angular Trading Manager Store](https://angular-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 - [Vue.js Trading Manager Store](https://vue-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 
-## Backend servers
+### Backend servers
 
 - [Kotlin Trading Manager Store](https://kotlin-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 - [Java Trader Store API](https://java-trader-store-api-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
@@ -47,16 +51,23 @@ GraphQL, REST, Kafka, PostgreSQL, Tekton, and Helm.
 - [Python Trading Manager Store](https://python-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 - [Node.js Trading Manager Store](https://node-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 
-## GraphQL servers
+### GraphQL servers
 
 - [Java GraphQL Trading Manager Store](https://java-graphql-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 - [Go GraphQL Trading Manager Store](https://go-gql-trading-manager-store-app-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
 
-## Kafka
+### Kafka
 
 All backend servers are connected through Kafka. When one server updates the database,
 the event is distributed to the other servers so that connected services receive updates.
 
-## Database
+### Database
 
 PostgreSQL is used as the application database on OpenShift.
+
+## Camunda
+
+- [Keycloak](https://camunda-keycloak-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
+- [Camunda API](https://camunda-api-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
+- [Optimize](https://camunda-optimize-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
+- [Identity](https://camunda-identity-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
