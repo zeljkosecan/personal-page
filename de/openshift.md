@@ -74,3 +74,11 @@ PostgreSQL wird als Anwendungsdatenbank auf OpenShift verwendet.
 - [Camunda API](https://camunda-api-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
 - [Optimize](https://camunda-optimize-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
 - [Identity](https://camunda-identity-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
+
+## Red Hat Developer Hub (RHDH)
+
+- [Red Hat Developer Hub](https://redhat-developer-hub-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com)
+
+## Open WebUI für Ollama
+
+- [Open WebUI für Ollama](https://ollama-ollama-webui-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
