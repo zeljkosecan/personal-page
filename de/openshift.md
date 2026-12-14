@@ -40,23 +40,23 @@ GraphQL, REST, Kafka, PostgreSQL, Tekton und Helm.
 
 ### Statische Anwendungen
 
-- [React + Vite + TypeScript Trading Manager Store](https://react-vite-ts-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
-- [Angular Trading Manager Store](https://angular-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
-- [Vue.js Trading Manager Store](https://vue-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [React + Vite + TypeScript Trading Manager Store](https://react-vite-ts-trading-manager-store-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
+- [Angular Trading Manager Store](https://angular-trading-manager-store-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
+- [Vue.js Trading Manager Store](https://vue-trading-manager-store-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
 
 ### Backend-Server
 
-- [Kotlin Trading Manager Store](https://kotlin-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
-- [Java Trader Store API](https://java-trader-store-api-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
-- [Go Trading Manager Store](https://go-trading-manager-store-app-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
-- [.NET Trading Manager Store API](https://net-trading-manager-store-api-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
-- [Python Trading Manager Store](https://python-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
-- [Node.js Trading Manager Store](https://node-trading-manager-store-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [Kotlin Trading Manager Store](https://python-trading-manager-store-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
+- [Java Trader Store API](https://java-trader-store-api-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
+- [Go Trading Manager Store](https://go-trading-manager-store-app-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
+- [.NET Trading Manager Store API](https://net-trading-manager-store-api-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
+- [Python Trading Manager Store](https://python-trading-manager-store-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
+- [Node.js Trading Manager Store](https://node-trading-manager-store-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
 
 ### GraphQL-Server
 
-- [Java GraphQL Trading Manager Store](https://java-graphql-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
-- [Go GraphQL Trading Manager Store](https://go-gql-trading-manager-store-app-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com/)
+- [Java GraphQL Trading Manager Store](https://java-graphql-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
+- [Go GraphQL Trading Manager Store](https://go-gql-trading-manager-store-app-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com/)
 
 ### Kafka
 
@@ -77,7 +77,7 @@ PostgreSQL wird als Anwendungsdatenbank auf OpenShift verwendet.
 
 ## Red Hat Developer Hub (RHDH)
 
-- [Red Hat Developer Hub](https://redhat-developer-hub-ze1se1-dev.apps.rm2.thpm.p1.openshiftapps.com)
+- [Red Hat Developer Hub](https://redhat-developer-hub-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com)
 
 ## Open WebUI für Ollama
 
