@@ -77,7 +77,7 @@ PostgreSQL wird als Anwendungsdatenbank auf OpenShift verwendet.
 
 ## Red Hat Developer Hub (RHDH)
 
-- [Red Hat Developer Hub](https://redhat-developer-hub-tradingmanagerch-dev.apps.rm3.7wse.p1.openshiftapps.com)
+- [Red Hat Developer Hub](https://redhat-developer-hub-rhdhch-dev.apps.rm3.7wse.p1.openshiftapps.com)
 
 ## Open WebUI für Ollama
 
