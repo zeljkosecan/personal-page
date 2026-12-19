@@ -70,10 +70,10 @@ PostgreSQL wird als Anwendungsdatenbank auf OpenShift verwendet.
 
 ## Camunda
 
-- [Keycloak](https://camunda-keycloak-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
-- [Camunda API](https://camunda-api-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
-- [Optimize](https://camunda-optimize-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
-- [Identity](https://camunda-identity-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
+- [Keycloak](https://camunda-keycloak-camundach01-dev.apps.rm2.thpm.p1.openshiftapps.com)
+- [Camunda API](https://camunda-api-camundach01-dev.apps.rm2.thpm.p1.openshiftapps.com)
+- [Optimize](https://camunda-optimize-camundach01-dev.apps.rm2.thpm.p1.openshiftapps.com)
+- [Identity](https://camunda-identity-camundach01-dev.apps.rm2.thpm.p1.openshiftapps.com)
 
 ## Red Hat Developer Hub (RHDH)
 
@@ -81,4 +81,4 @@ PostgreSQL wird als Anwendungsdatenbank auf OpenShift verwendet.
 
 ## Open WebUI für Ollama
 
-- [Open WebUI für Ollama](https://ollama-ollama-webui-zesech01-dev.apps.rm1.0a51.p1.openshiftapps.com)
+- [Open WebUI für Ollama](https://ollama-ollama-webui-genaich-01-dev.apps.rm2.thpm.p1.openshiftapps.com)
